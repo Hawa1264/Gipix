@@ -267,6 +267,7 @@
 
     .team-container {
       background-color: #f5eeeed2;
+      margin-top: 60px;
     }
 
     .team-header {
@@ -555,6 +556,7 @@
 
     .Pricing {
       background: url(assets/pricing-plans.jpg);
+      margin-top: 60px;
     }
 
     .cont-price {
@@ -683,7 +685,7 @@
     }
 
     .FAQ-s {
-      margin-top: 2rem;
+      margin-top: 140px;
     }
 
     .faq {
@@ -769,6 +771,10 @@
       margin-right: 20px;
       border-bottom-right-radius: 0;
     }
+
+
+
+
 
     footer {
       background-color: #1f1f4a;
@@ -884,10 +890,225 @@
 
     }
 
+    main.contact-section {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      padding: 40px;
+      max-width: 1752px;
+      /* ✅ max width for large screens */
+      margin: auto;
+    }
+
+    .form-area {
+      background: #fff;
+      padding: 40px;
+      border-radius: 14px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-area h3 {
+      color: #0078ff;
+      font-size: 1.9rem;
+    }
+
+    .form-area h3 span {
+      color: #00c6ff;
+    }
+
+    .form-area .lead {
+      margin-top: 8px;
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    form {
+      margin-top: 25px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    label {
+      font-weight: 600;
+      margin-bottom: 6px;
+      display: block;
+      color: #0078ff;
+      font-size: 1.1rem;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      transition: 0.3s ease;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #0078ff;
+      outline: none;
+      box-shadow: 0 0 5px rgba(0, 120, 255, 0.3);
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .send-btn {
+      margin-top: 25px;
+      background: linear-gradient(135deg, #0078ff, #00c6ff);
+      color: #fff;
+      border: none;
+      padding: 14px 32px;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .send-btn:hover {
+      background: linear-gradient(135deg, #0060d6, #00aaff);
+    
+    }
+
+    .contact-card {
+      background: #fff;
+      padding: 50px;
+      border-radius: 14px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-icon {
+      font-size: 2.3rem;
+      color:var(--color-muted);
+      margin-bottom: 10px;
+    }
+
+    .title2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--color-primary);
+    }
+
+    .small {
+      font-size: 1rem;
+      color: black;
+      margin-top: 5px;
+      font-weight: 500;
+      line-height: 30px;
+    }
+
+    .box {
+      margin-top: 25px;
+      border-radius: 12px;
+      border: 1px solid #e0e0e0;
+      padding: 20px;
+      background: #fafafa;
+    }
+
+    .box h4 {
+      color:var(--color-primary);
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+    }
+
+    .social-round {
+      margin-top: 25px;
+    }
+
+    .social-round a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: var(--color-secondry);
+      color: white;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      margin-right: 10px;
+      transition: 0.3s ease;
+    }
+    @media (max-width: 1752px) {
+      main.contact-section {
+        max-width: 90%;
+        gap: 30px;
+      }
+
+      .form-area,
+      .contact-card {
+        padding: 35px;
+      }
+    }
+
+
+    @media (max-width: 759px) {
+      main.contact-section {
+        grid-template-columns: 1fr;
+        padding: 25px;
+      }
+
+      .form-area,
+      .contact-card {
+        padding: 25px;
+      }
+
+      .form-area h3 {
+        font-size: 1.6rem;
+      }
+
+      input,
+      textarea {
+        padding: 12px;
+      }
+    }
+
+
+    @media (max-width: 450px) {
+      main.contact-section {
+        padding: 15px;
+      }
+
+      .form-area h3 {
+        font-size: 1.3rem;
+      }
+
+      .lead {
+        font-size: 0.9rem;
+      }
+
+      .send-btn {
+        width: 100%;
+        padding: 12px;
+        font-size: 0.9rem;
+      }
+
+      .social-round a {
+        width: 35px;
+        height: 35px;
+        line-height: 35px;
+        font-size: 0.85rem;
+      }
+    }
+
+
+
+
     @media (max-width: 750px) {
 
       .logo img {
         width: 60%;
+
+
+
       }
 
       .nav {
@@ -941,6 +1162,17 @@
       .About-img img {
         width: 90%;
         height: auto;
+      }
+
+      .sponsor {
+        gap: 25px;
+        flex-direction: column;
+        width: 260px;
+
+      }
+
+      .sponsor img {
+        width: 50%
       }
 
       .team-container .partner-team {
@@ -1019,26 +1251,38 @@
 
       .logo img {
         width: 60%;
+        display: none;
       }
+
       .nav {
         flex-direction: row;
         justify-content: space-around;
-        width: 70%;
+        width: 100%;
       }
 
       .menus ul {
-        flex-direction: row;
-        font-size: 14px;
-        gap: 5px;
+        flex-direction: column;
+        gap: 15px;
         padding: 0;
+        position: static;
+
+      }
+
+      .menus ul li a {
+        color: white;
+        font-size: 1rem;
+        position: static;
+
       }
 
       .icon img {
         width: 10%;
+        display: none;
       }
 
       .num {
         font-size: 14px;
+        display: none;
       }
 
       .count {
@@ -1054,42 +1298,132 @@
         font-size: 18px;
       }
 
+      .reviews {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .review-card {
+        display: flex;
+        flex-direction: row;
+        margin-left: 6rem;
+      }
+
+      .card-header1 {
+        font-size: 14px;
+      }
+
+      .About h2 {
+        font-size: 14px;
+      }
+
+      .p1 {
+        font-size: 18px;
+      }
+
+      .prag-team {
+        font-size: 1.7rem;
+
+      }
+
+      .team-hero {
+        font-size: 18px;
+
+      }
+
       .form-row input {
         width: 100%;
       }
 
+      .count-container {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .card-header2 {
+        font-size: 18px;
+        width: 100%;
+      }
+
+      .card-header1 {
+        font-size: 12px;
+        width: 100%;
+      }
+
+      .cards {
+        flex-direction: column;
+        padding: 0;
+      }
+
       .list-card,
       .team-container .partner-team,
-      .cards,
       .cont-price {
         flex-direction: column;
         align-items: center;
+        padding: 0;
         gap: 20px;
 
       }
 
+      .gmail {
+        flex-direction: column;
+      }
+
+      .gmail h3 {
+        font-size: 14px;
+        width: 100%;
+
+      }
+
+      .gmail .btns button {
+        font-size: 14px;
+        padding: 15px;
+        margin-bottom: 2rem;
+        margin-top: 20px;
+
+      }
+
+      .left-card-text h2 {
+        font-size: 14px;
+        width: 100%;
+        flex-direction: column;
+      }
+
+      .left-card-img img {
+        width: 40px;
+      }
+
       .Basic-plan {
-        width: 90%;
+        width: 80%;
       }
 
       .tile-discount {
-        width: 50%;
+        width: 100%;
         flex-direction: column;
-        text-align: left;
-        margin-right: 10rem;
         font-size: 18px;
+        margin: 0;
+      }
+
+      .plan-discount {
+        flex-direction: column;
+        padding: 0;
+        margin: 0;
       }
 
       .plan-discount img {
         width: 20%;
-        margin-right: 20rem;
 
       }
 
-      .sponsor img{
+      .sponsor {
         gap: 20px;
         flex-direction: column;
-        width: 50%;
+
+      }
+
+      .sponsor img {
+        width: 60%;
+
       }
 
 
@@ -1119,9 +1453,11 @@
       .question {
         width: 100%;
         font-size: 14px;
+        padding: 0;
+        flex-direction: column;
       }
 
-       .footer-top {
+      .footer-top {
         flex-direction: row;
         width: 100%;
         align-items: center;
